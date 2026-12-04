@@ -6,7 +6,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>pe.cibertec</groupId>
-    <artifactId>t2-pregunta1-hotel-1</artifactId>
+    <artifactId>t2-pregunta2-selenium-cucumber</artifactId>
     <version>1.0-SNAPSHOT</version>
 
     <properties>
